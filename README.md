@@ -1,16 +1,17 @@
-# pop_menu
+ 🌤️ Simple Weather App (Flutter)
 
-A new Flutter project.
+A basic single-page Flutter application that displays the current weather for a specified city using the OpenWeatherMap API.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🧩 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 🔍 Fetch weather by city name
+- 🌡️ Shows current temperature, condition, and location
+- 📡 Uses OpenWeatherMap API for real-time data
+- 🧼 Clean and minimal UI
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
+<img width="275" height="505" alt="weather 1" src="https://github.com/user-attachments/assets/885511f5-747c-4c80-bdbe-b3adcca85db9" />
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="271" height="507" alt="weather 2" src="https://github.com/user-attachments/assets/c10c8cb3-486c-481e-accc-e91e5fa5e1ab" />
